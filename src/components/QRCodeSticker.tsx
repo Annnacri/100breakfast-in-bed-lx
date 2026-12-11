@@ -11,7 +11,7 @@ interface QRCodeStickerProps {
 }
 
 export const QRCodeSticker: React.FC<QRCodeStickerProps> = ({
-  url = 'https://breakfastinbedlx.com',
+  url = 'https://www.breakfastinbedlx.com',
   className = '',
   showActions = true,
 }) => {

@@ -340,12 +340,12 @@ export const StoryChapters: React.FC<StoryChaptersProps> = ({
               </span>
             </div>
             <a
-              href="https://www.breakfasinbedlx.com/"
+              href="https://www.breakfastinbedlx.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-xs font-mono text-amber-800 hover:text-amber-600 font-bold flex items-center gap-1.5 whitespace-nowrap"
             >
-              <span>breakfasinbedlx.com</span>
+              <span>breakfastinbedlx.com</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
           </div>
