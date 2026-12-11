@@ -25,8 +25,8 @@ export const QRCodeSticker: React.FC<QRCodeStickerProps> = ({
       width: 400,
       margin: 1,
       color: {
-        dark: '#f59e0b', // Vibrant Gold / Amber
-        light: '#111111', // Dark background
+        dark: '#111111', // High contrast dark
+        light: '#ffffff', // High contrast white
       },
       errorCorrectionLevel: 'H',
     })
@@ -97,8 +97,8 @@ export const QRCodeSticker: React.FC<QRCodeStickerProps> = ({
       width: 380,
       margin: 1,
       color: {
-        dark: '#f59e0b',
-        light: '#111111',
+        dark: '#111111',
+        light: '#ffffff',
       },
       errorCorrectionLevel: 'H',
     }).then(() => {
